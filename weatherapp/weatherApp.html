@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="weatherApp.css" />
+    <script defer src="weatherApp.js"></script>
+  </head>
+  <body>
+    <section>
+      <div class="tittle">Weather App</div>
+      <div class="search-box">
+        <input type="text" id="location" placeholder="Search for location" />
+        <button onclick="getWeather()">Get Weather</button>
+      </div>
+      <div class="weather-result">
+        <div id="city"></div>
+        <div id="temp"></div>
+        <div id="feels"></div>
+        <div id="Humidity"></div>
+        <div id="Wind"></div>
+      </div>
+    </section>
+  </body>
+</html>

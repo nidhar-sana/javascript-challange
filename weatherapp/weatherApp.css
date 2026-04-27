@@ -1,0 +1,53 @@
+section {
+  border: 2px solid;
+  background: radial-gradient(rgb(142, 226, 129), blue);
+  padding: 3%;
+}
+
+.tittle {
+  text-align: center;
+  padding: 3%;
+  font-family: sans-serif;
+  font-size: larger;
+}
+button {
+  background-color: blue;
+}
+
+#location {
+  width: 25%;
+}
+.search-box {
+  display: flex;
+  justify-content: center;
+}
+
+.weather-result {
+  display: flex;
+  justify-content: space-around;
+  padding: 3%;
+}
+
+.box {
+  background-color: white;
+  width: 6%;
+  padding: 1%;
+  border: 2px solid;
+}
+
+/* #feels {
+  border: 2px solid;
+  background-color: aliceblue;
+  width: 6%;
+  padding: 1%;
+}
+
+#Humanity {
+  
+}
+#Wind {
+  border: 2px solid;
+  background-color: white;
+  width: 6%;
+  padding: 1%;
+} */

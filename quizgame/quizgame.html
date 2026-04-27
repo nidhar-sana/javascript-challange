@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>quiz</title>
+    <link rel="stylesheet" href="quizgame.css" />
+    <script src="quizgame.js"></script>
+  </head>
+  <body>
+    <section>
+      <div id="quiztittle">QUIZ GAMES</div>
+      <div>
+        <button id="start" onclick="loadQuestion()">Start Quiz</button>
+        <div id="question"></div>
+
+        <button onclick="Checkanswer(0)" id="option1"></button>
+        <button onclick="Checkanswer(1)" id="option2"></button>
+        <button onclick="Checkanswer(2)" id="option3"></button>
+      </div>
+      <div id="answer"></div>
+
+      <button id="next" style="display: none" onclick="next()">next</button>
+      <button id="finish" style="display: none" onclick="finish()">
+        finish
+      </button>
+    </section>
+  </body>
+</html>

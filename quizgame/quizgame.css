@@ -1,0 +1,34 @@
+section {
+  
+  border: 2px solid;
+  border-radius: 3%;
+  background: radial-gradient(rgb(241, 85, 181), rgb(220, 182, 211));
+  padding: 3%;
+}
+
+#quiztittle {
+  text-align: center;
+  padding: 1%;
+  font-family: sans-serif;
+  font-size: larger;
+}
+#start {
+  background-color: rgb(186, 20, 170);
+  border: 0;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+/* #location {
+  width: 25%;
+}
+.search-box {
+  display: flex;
+  justify-content: center;
+}
+
+.weather-result {
+  display: flex;
+  justify-content: space-around;
+  padding: 3%;
+} */
